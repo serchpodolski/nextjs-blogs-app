@@ -8,6 +8,8 @@ export default function RootLayout({children} : { children: React.ReactNode }) {
           <Link href="/">Home</Link>
           {" | "}
           <Link href="/blogs">Blogs</Link>
+          {" | "}
+          <Link href="/blogs/new">Add New Blog</Link>
         </nav>
         {children}
       </body>
